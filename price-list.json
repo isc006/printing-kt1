@@ -1,0 +1,9 @@
+{
+  "author": "Мамин Марат Сулейманович",
+  "group": "3П3.24",
+  "prices_kopecks": {
+    "flyer": {"matte": 450, "glossy": 550},
+    "postcard": {"matte": 700, "glossy": 850},
+    "business-card": {"matte": 300, "glossy": 400}
+  }
+}

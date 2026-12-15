@@ -23,3 +23,5 @@ python estimate.py flyer matte 200
 
 Подробности находятся в [описании конфликта](git-conflict.md).
 Локальный граф показывает `git log --graph --oneline --all`.
+
+[Граф веток на GitHub](https://github.com/isc006/printing-kt1/network).
